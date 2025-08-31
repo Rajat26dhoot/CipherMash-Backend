@@ -183,7 +183,7 @@ userSchema.index({ username: 1 });
 userSchema.index({ walletAddress: 1 });
 userSchema.index({ isActive: 1 });
 userSchema.index({ isEmailVerified: 1 });
-
+//update somehting
 const User = mongoose.model('User', userSchema);
 
 module.exports = { User };
